@@ -1,0 +1,10 @@
+name: Security Testing
+description: Focus on security aspects and access controls.
+coverage_categories:
+  - Security
+  - Edge
+depth: High
+tone: Technical
+instructions: |
+  Focus purely on security-related aspects such as unauthorized access, injection attempts, and permission boundaries.
+  Ignore standard functional paths unless they relate to security validation.

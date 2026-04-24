@@ -1,0 +1,11 @@
+name: Functional Testing
+description: Standard functional test coverage including positive and negative paths.
+coverage_categories:
+  - Positive
+  - Negative
+depth: Comprehensive
+tone: Formal
+instructions: |
+  Focus on the main functionality described in the user story.
+  Ensure all acceptance criteria are met with positive test cases.
+  Include at least two negative test cases handling invalid inputs or error states.
